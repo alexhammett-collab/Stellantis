@@ -30,7 +30,7 @@ const PRINCIPLES = [
 
 export default function ClosingSection() {
   return (
-    <section className="relative py-32 px-6 overflow-hidden" id="principles">
+    <section className="relative py-20 md:py-32 px-4 md:px-6 overflow-hidden" id="principles">
       <div
         className="absolute inset-0"
         style={{
@@ -66,7 +66,7 @@ export default function ClosingSection() {
         </div>
 
         <div
-          className="rounded-3xl p-10 md:p-16 text-center relative overflow-hidden"
+          className="rounded-3xl p-6 md:p-16 text-center relative overflow-hidden"
           style={{
             background: "linear-gradient(135deg, rgba(201,168,76,0.08) 0%, rgba(13,19,32,0.98) 50%, rgba(201,168,76,0.05) 100%)",
             border: "1px solid rgba(201,168,76,0.25)",

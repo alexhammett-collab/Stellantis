@@ -43,7 +43,7 @@ const DEPLOYMENT_AREAS = [
 
 export default function MercedesSection() {
   return (
-    <section className="relative py-32 px-6 overflow-hidden" id="the-precedent">
+    <section className="relative py-20 md:py-32 px-4 md:px-6 overflow-hidden" id="the-precedent">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: "url('https://images.unsplash.com/photo-1573940340101-60e2fc3f7053?w=1800&q=80&auto=format&fit=crop')" }}
@@ -52,7 +52,7 @@ export default function MercedesSection() {
       <div className="absolute top-0 left-0 right-0 h-px" style={{ background: "linear-gradient(90deg, transparent, rgba(201,168,76,0.3), transparent)" }} />
 
       <div className="max-w-6xl mx-auto relative z-10">
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start">
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[rgba(201,168,76,0.2)] bg-[rgba(201,168,76,0.04)] mb-6">
               <span className="text-xs tracking-[0.2em] text-[#c9a84c] uppercase font-medium">Automotive Precedent</span>
@@ -77,7 +77,7 @@ export default function MercedesSection() {
               <div className="space-y-4">
                 {DEPLOYMENT_AREAS.map((area) => (
                   <div key={area.area} className="flex items-start gap-4">
-                    <div className="flex-shrink-0 text-xs font-bold tracking-widest text-[#c9a84c] uppercase w-24 pt-0.5">{area.area}</div>
+                    <div className="flex-shrink-0 text-xs font-bold tracking-widest text-[#c9a84c] uppercase w-20 md:w-24 pt-0.5">{area.area}</div>
                     <div>
                       <div className="flex gap-1.5 mb-1 flex-wrap">
                         {area.tools.map((t) => (

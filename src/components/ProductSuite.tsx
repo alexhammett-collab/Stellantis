@@ -125,7 +125,7 @@ export default function ProductSuite() {
   const product = PRODUCTS.find((p) => p.id === active)!;
 
   return (
-    <section className="relative py-32 px-6 overflow-hidden" id="product-suite">
+    <section className="relative py-20 md:py-32 px-4 md:px-6 overflow-hidden" id="product-suite">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: "url('https://images.unsplash.com/photo-1570477885407-9612a648f2d5?w=1800&q=80&auto=format&fit=crop')" }}
@@ -166,8 +166,8 @@ export default function ProductSuite() {
           ))}
         </div>
 
-        <div className="luxury-card rounded-3xl p-8 md:p-12">
-          <div className="flex items-start gap-6 mb-8">
+        <div className="luxury-card rounded-3xl p-6 md:p-12">
+          <div className="flex flex-col sm:flex-row items-start gap-4 md:gap-6 mb-8">
             <div className="p-3 rounded-2xl flex-shrink-0" style={{ background: `${product.colour}18`, border: `1px solid ${product.colour}35` }}>
               <ProductIcon id={product.id} colour={product.colour} />
             </div>
@@ -175,7 +175,7 @@ export default function ProductSuite() {
               <div className="text-xs tracking-widest uppercase mb-1" style={{ color: product.colour }}>
                 {product.tagline}
               </div>
-              <h3 className="text-3xl font-bold text-[rgba(240,236,228,0.9)]">{product.name}</h3>
+              <h3 className="text-2xl md:text-3xl font-bold text-[rgba(240,236,228,0.9)]">{product.name}</h3>
               <p className="text-sm text-[rgba(240,236,228,0.4)] mt-0.5">{product.label}</p>
             </div>
           </div>

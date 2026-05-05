@@ -169,7 +169,7 @@ export default function UseCasesSection() {
   const uc = USE_CASES.find((u) => u.id === active)!;
 
   return (
-    <section className="relative py-32 px-6 overflow-hidden" id="use-cases">
+    <section className="relative py-20 md:py-32 px-4 md:px-6 overflow-hidden" id="use-cases">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: "url('https://images.unsplash.com/photo-1577057802138-c8b0286f2871?w=1800&q=80&auto=format&fit=crop')" }}
@@ -212,8 +212,8 @@ export default function UseCasesSection() {
         </div>
 
         <div className="luxury-card rounded-3xl overflow-hidden">
-          <div className="p-8 md:p-12" style={{ borderBottom: `1px solid ${uc.colour}20` }}>
-            <div className="flex items-start gap-6 mb-6">
+          <div className="p-6 md:p-12" style={{ borderBottom: `1px solid ${uc.colour}20` }}>
+            <div className="flex flex-col sm:flex-row items-start gap-4 md:gap-6 mb-6">
               <div
                 className="text-3xl flex-shrink-0 w-14 h-14 flex items-center justify-center rounded-2xl"
                 style={{ background: `${uc.colour}15`, border: `1px solid ${uc.colour}30`, color: uc.colour }}
@@ -224,7 +224,7 @@ export default function UseCasesSection() {
                 <div className="text-xs tracking-widest uppercase mb-1" style={{ color: uc.colour }}>
                   {uc.label}
                 </div>
-                <h3 className="text-3xl md:text-4xl font-bold text-[rgba(240,236,228,0.9)] leading-tight">
+                <h3 className="text-2xl md:text-4xl font-bold text-[rgba(240,236,228,0.9)] leading-tight">
                   {uc.headline}
                   <br />
                   <span style={{ color: uc.colour }}>{uc.subhead}</span>
@@ -234,7 +234,7 @@ export default function UseCasesSection() {
             <p className="text-[rgba(240,236,228,0.6)] leading-relaxed max-w-3xl">{uc.scenario}</p>
           </div>
 
-          <div className="p-8 md:p-12">
+          <div className="p-6 md:p-12">
             <div className="text-xs tracking-widest text-[rgba(240,236,228,0.3)] uppercase mb-8">How It Works</div>
             <div className="grid md:grid-cols-2 gap-6">
               {uc.howItWorks.map((step) => (

@@ -41,17 +41,17 @@ export default function HeroSection() {
 
       <div className="relative z-10 flex-1 flex flex-col items-center justify-center px-6 pt-32 pb-16 text-center">
         {/* Logo lockup */}
-        <div className="flex items-center gap-5 mb-10">
+        <div className="flex flex-wrap items-center justify-center gap-4 mb-10">
           <img
             src="/stellantis-logo-blue.jpg"
             alt="Stellantis"
-            className="h-20 w-auto rounded-md"
+            className="h-12 md:h-16 w-auto rounded-md"
           />
           <span className="text-[rgba(201,168,76,0.3)] text-xl font-thin">×</span>
           <img
             src="/cognition-logo.png"
             alt="Cognition"
-            className="h-16 w-auto opacity-90"
+            className="h-10 md:h-14 w-auto opacity-90"
           />
         </div>
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[rgba(201,168,76,0.3)] bg-[rgba(201,168,76,0.05)] mb-8">
@@ -61,7 +61,7 @@ export default function HeroSection() {
           </span>
         </div>
 
-        <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6 max-w-5xl leading-[1.05]">
+        <h1 className="text-4xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6 max-w-5xl leading-[1.05]">
           <span className="gold-gradient">Engineering</span>
           <br />
           <span className="text-[rgba(240,236,228,0.9)]">Without Limits</span>

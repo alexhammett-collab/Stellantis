@@ -25,7 +25,7 @@ const PARADIGM_ITEMS = [
 
 export default function ShiftSection() {
   return (
-    <section className="relative py-32 px-6 overflow-hidden" id="the-shift">
+    <section className="relative py-20 md:py-32 px-4 md:px-6 overflow-hidden" id="the-shift">
       <div className="absolute inset-0" style={{ background: "radial-gradient(ellipse 60% 40% at 50% 50%, rgba(201,168,76,0.04) 0%, transparent 70%)" }} />
 
       <div className="max-w-6xl mx-auto relative z-10">
@@ -73,8 +73,8 @@ export default function ShiftSection() {
           ))}
         </div>
 
-        <div className="mt-16 luxury-card rounded-2xl p-10 text-center">
-          <p className="text-2xl md:text-3xl font-light text-[rgba(240,236,228,0.85)] leading-relaxed max-w-3xl mx-auto">
+        <div className="mt-16 luxury-card rounded-2xl p-6 md:p-10 text-center">
+          <p className="text-xl md:text-3xl font-light text-[rgba(240,236,228,0.85)] leading-relaxed max-w-3xl mx-auto">
             "Only{" "}
             <span className="gold-gradient font-semibold">20% of engineering time</span>{" "}
             is spent writing code. The rest goes into planning, reviewing, maintaining and firefighting. Cognition's suite

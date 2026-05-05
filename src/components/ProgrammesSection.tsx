@@ -53,7 +53,7 @@ const PROGRAMMES = [
 
 export default function ProgrammesSection() {
   return (
-    <section className="relative py-32 px-6 overflow-hidden" id="programmes">
+    <section className="relative py-20 md:py-32 px-4 md:px-6 overflow-hidden" id="programmes">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: "url('https://images.unsplash.com/photo-1753637508642-af8f825bc16e?w=1800&q=80&auto=format&fit=crop')" }}
